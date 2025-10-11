@@ -25,7 +25,7 @@ function Register() {
     setError("");
     
     try {
-      await axios.post("http://localhost:5000/api/register", formData);
+      await axios.post("https://luct-backend-bbbj.onrender.com/api/register", formData);
       alert("Registration successful! You can now login.");
       navigate("/login");
     } catch (err) {
