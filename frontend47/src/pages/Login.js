@@ -24,7 +24,7 @@ function Login() {
     setError("");
     
     try {
-      const res = await axios.post("http://localhost:5000/api/login", formData);
+      const res = await axios.post("https://luct-backend-bbbj.onrender.com/api/login", formData);
       login(res.data.token, res.data.user); // Assuming login in AuthContext can handle token and user; adjust if needed
 
       // redirect based on role
