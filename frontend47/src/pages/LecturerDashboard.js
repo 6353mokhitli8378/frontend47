@@ -100,7 +100,7 @@ const Lecturer = () => {
   const submitMonitoringData = async () => {
     try {
       const token = localStorage.getItem('token');
-      await axios.post('https://luct-backend-1-3o8u.onrender.com/api/lecturer/monitoring', 
+      await axios.post('https://luct-backend-1-0ph4.onrender.com/api/lecturer/monitoring', 
         monitoringData,
         { headers: { Authorization: `Bearer ${token}` } }
       );
@@ -117,7 +117,7 @@ const Lecturer = () => {
   const submitRatingData = async () => {
     try {
       const token = localStorage.getItem('token');
-      await axios.post('https://luct-backend-1-3o8u.onrender.com/api/lecturer/ratings', 
+      await axios.post('https://luct-backend-1-0ph4.onrender.com/api/lecturer/ratings', 
         ratingData,
         { headers: { Authorization: `Bearer ${token}` } }
       );
@@ -134,7 +134,7 @@ const Lecturer = () => {
   const submitChallengeData = async () => {
     try {
       const token = localStorage.getItem('token');
-      await axios.post('https://luct-backend-1-3o8u.onrender.com/api/lecturer/challenges', 
+      await axios.post('https://luct-backend-1-0ph4.onrender.com/api/lecturer/challenges', 
         challengeData,
         { headers: { Authorization: `Bearer ${token}` } }
       );
@@ -151,7 +151,7 @@ const Lecturer = () => {
   const submitWeeklyReport = async () => {
     try {
       const token = localStorage.getItem('token');
-      await axios.post('https://luct-backend-1-3o8u.onrender.com/api/lecturer/weekly-reports', 
+      await axios.post('https://luct-backend-1-0ph4.onrender.com/api/lecturer/weekly-reports', 
         weeklyReportData,
         { headers: { Authorization: `Bearer ${token}` } }
       );
