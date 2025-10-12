@@ -28,7 +28,7 @@ const ProgramLeader = ({ userData, onLogout }) => {
     priority: "normal",
   })
 
-  const API_BASE_URL = "https://luct-backend-1-3o8u.onrender.com/api"
+  const API_BASE_URL = "https://luct-backend-1-0ph4.onrender.com/api"
 
   // Group programs by category
   const programCategories = {
