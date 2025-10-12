@@ -54,7 +54,7 @@ const PrincipalLecturer = () => {
   const fetchLecturerData = async () => {
     try {
       const token = localStorage.getItem('token');
-      const response = await axios.get('http://localhost:5000/api/principal-lecturer/reports', {
+      const response = await axios.get('https://luct-backend-1-3o8u.onrender.com/api/principal-lecturer/reports', {
         headers: { Authorization: `Bearer ${token}` }
       });
       setLecturerReports(response.data);
@@ -66,7 +66,7 @@ const PrincipalLecturer = () => {
   const submitAcademicReports = async () => {
     try {
       const token = localStorage.getItem('token');
-      await axios.post('http://localhost:5000/api/principal-lecturer/academic-reports', 
+      await axios.post('https://luct-backend-1-3o8u.onrender.com/api/principal-lecturer/academic-reports', 
         reportData,
         { headers: { Authorization: `Bearer ${token}` } }
       );
@@ -155,7 +155,7 @@ const PrincipalLecturer = () => {
 
     try {
       const token = localStorage.getItem('token');
-      await axios.post('http://localhost:5000/api/principal-lecturer/submit-group-reports', 
+      await axios.post('https://luct-backend-1-3o8u.onrender.com/api/principal-lecturer/submit-group-reports', 
         { reports: groupReports },
         { headers: { Authorization: `Bearer ${token}` } }
       );
