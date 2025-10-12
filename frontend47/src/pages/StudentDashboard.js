@@ -30,7 +30,7 @@ const Student = ({ userData, onLogout }) => {
   const [availablePrograms, setAvailablePrograms] = useState({});
 
   // API Base URL
-  const API_BASE_URL = 'http://localhost:3001/api';
+  const API_BASE_URL = 'https://luct-backend-1-0ph4.onrender.com/api';
 
   // FICT Programs Data
   const fictPrograms = {
