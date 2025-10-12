@@ -54,7 +54,7 @@ const PrincipalLecturer = () => {
   const fetchLecturerData = async () => {
     try {
       const token = localStorage.getItem('token');
-      const response = await axios.get('https://luct-backend-1-3o8u.onrender.com/api/principal-lecturer/reports', {
+      const response = await axios.get('https://luct-backend-1-0ph4.onrender.com/api/principal-lecturer/reports', {
         headers: { Authorization: `Bearer ${token}` }
       });
       setLecturerReports(response.data);
